@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,OK,OK,PASS,evidence.pdf
+T02,Missing or empty input,missing watts,missing watts,PASS,evidence.pdf
+T03,Constraint violation,invalid watts,invalid watts,PASS,evidence.pdf

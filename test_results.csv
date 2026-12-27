@@ -1,0 +1,4 @@
+case,expected,observed,result
+Normal (synthetic),OK,OK,PASS
+Missing watts (synthetic),missing watts,missing watts,PASS
+Negative watts (synthetic),invalid watts,invalid watts,PASS
